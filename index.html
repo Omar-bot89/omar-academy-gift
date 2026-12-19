@@ -56,6 +56,11 @@ input[type=email]:focus{outline:2px solid var(--gold)}
 .social{display:flex;gap:10px;margin-top:16px}
 .social a{flex:1;text-align:center;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 6px;color:var(--ar);text-decoration:none;font-size:14.5px;font-weight:700}
 .foot{color:var(--mut);font-size:13px;text-align:center;margin-top:26px;line-height:2}
+.stickybar{position:fixed;bottom:0;left:0;right:0;background:rgba(16,22,35,.96);border-top:1px solid var(--bd);padding:10px 16px;z-index:10}
+.stickybar .in{max-width:640px;margin:0 auto;display:flex;gap:10px;align-items:center}
+.stickybar .t{flex:1;font-size:14px;font-weight:700}
+.stickybar a{background:var(--gold);color:#101623;font-weight:800;border-radius:10px;padding:11px 18px;text-decoration:none;font-size:15px}
+body{padding-bottom:76px}
 .msg{display:none;margin-top:12px;border-radius:12px;padding:13px 15px;font-size:15px}
 .msg.ok{display:block;background:#1c2b1c;border:1px solid var(--ok);color:#cdeccd}
 .msg.err{display:block;background:#2b1c1c;border:1px solid var(--bad);color:#f0cdcd}
@@ -67,10 +72,11 @@ input[type=email]:focus{outline:2px solid var(--gold)}
   <h1>الإنجليزية ليست صعبة…<br>أنت فقط تحتاج بداية صحيحة</h1>
   <div class="sub">منصة تفاعلية تبني أساسك خطوة بخطوة، بأسئلة بنمط الامتحان وتصحيح فوري، حتى تدخل قاعة الامتحان واثقًا. ابدأ بهديتك المجانية، ثم أكمل داخل المنصة.</div>
   <div class="stat">
-    <div class="s"><div class="n">39</div><div class="l">درسًا تأسيسيًا</div></div>
-    <div class="s"><div class="n">158</div><div class="l">سؤالًا تفاعليًا</div></div>
-    <div class="s"><div class="n">100%</div><div class="l">تصحيح فوري</div></div>
+    <div class="s"><div class="n">12</div><div class="l">صفحة في هديتك المجانية</div></div>
+    <div class="s"><div class="n">39</div><div class="l">درسًا في النوطة الشاملة</div></div>
+    <div class="s"><div class="n">158</div><div class="l">سؤالًا تفاعليًا بتصحيح فوري</div></div>
   </div>
+  <div class="card"><div class="t">🎁 هديتك المجانية «ابدأ التأسيس» — 12 صفحة</div><div class="d">اختبار مستوى من 10 أسئلة بمفتاح مفسّر، درس المضارع البسيط والمستمر كاملًا، صفحة بناء الجملة، قوالب موضوع جاهزة، أشهر 10 أخطاء، وخطة انطلاق لسبعة أيام.</div></div>
   <form id="leadForm1">
     <input type="email" id="email1" placeholder="بريدك الإلكتروني" required autocomplete="email">
     <input type="text" class="hp" id="hp1" tabindex="-1" autocomplete="off">
@@ -92,10 +98,10 @@ input[type=email]:focus{outline:2px solid var(--gold)}
   <div class="card"><div class="t">لا تحتاج أن تكون ممتازًا لتبدأ</div><div class="d">تحتاج فقط أن تبدأ لتصبح ممتازًا. كل درس في المنصة يبني على الذي قبله، بلا قفزات وبلا تعقيد.</div></div>
 
   <h2>ماذا ستجد داخل المنصة؟</h2>
-  <div class="card"><div class="t">📚 النوطة الشاملة + مقرر المادة كاملًا</div><div class="d">نوطة التأسيس الشاملة (39 درسًا و158 سؤالًا تفاعليًا) ومقرر اللغة الإنجليزية لشهادتي التاسع والبكالوريا كاملًا، درسًا درسًا بنمط الامتحان.</div></div>
-  <div class="card"><div class="t">🎯 اختبار مستوى وتحديات أسبوعية</div><div class="d">اختبار تحديد مستوى يوجّهك من أين تبدأ، وتحديات أسبوعية تبقيك في تقدم مستمر، بتصحيح فوري وشرح بالعربية.</div></div>
-  <div class="card"><div class="t">💾 تقدمك محفوظ + المزيد قادم</div><div class="d">تُحفظ إجاباتك وتكمل من حيث توقفت، مع نوطات متخصصة وبطاقات حفظ قادمة تباعًا داخل المنصة.</div></div>
-  <div class="card"><div class="t">🔒 محتوى المنصة للمشتركين المدعوين</div><div class="d">النوطة المجانية هديتك للبداية، أما محتوى المنصة الكامل فهو اشتراك خاص بالطلاب المدعوين والمسجلين، بمحتوى محمي ومتابعة من الأستاذ عمر البشير.</div></div>
+  <div class="card"><div class="t">📚 النوطة الشاملة + مقرر المادة</div><div class="d">نوطة التأسيس الشاملة: 39 درسًا و158 سؤالًا تفاعليًا بتصحيح فوري وشرح بالعربية، مع بنك أسئلة وامتحان تجريبي. ومقرر اللغة الإنجليزية لشهادتي التاسع والبكالوريا يُبنى درسًا درسًا بنمط الامتحان — قادم تباعًا داخل المنصة.</div></div>
+  <div class="card"><div class="t">🎯 اختبار مستوى وتحديات أسبوعية</div><div class="d">اختبار تحديد مستوى يوجّهك من أين تبدأ، وتحديات أسبوعية تبقيك في تقدم مستمر — قادمة تباعًا داخل المنصة.</div></div>
+  <div class="card"><div class="t">💾 تقدمك محفوظ + المزيد قادم</div><div class="d">تُحفظ إجاباتك وتقدمك على جهازك ومتصفحك، وتكمل من حيث توقفت في أي وقت. ونوطات متخصصة وبطاقات حفظ قادمة تباعًا.</div></div>
+  <div class="card"><div class="t">🔒 محتوى المنصة للمشتركين المدعوين</div><div class="d">النوطة المجانية هديتك للبداية، أما محتوى المنصة الكامل فهو اشتراك خاص بالطلاب المدعوين والمسجلين، بمحتوى محمي لا يظهر إلا داخل المنصة.</div></div>
   <div class="check">
     <div><span>✓</span> افهم القاعدة بمثال وفخّ امتحان</div>
     <div><span>✓</span> تدرّب فورًا وصحّح خطأك في لحظته</div>
@@ -136,14 +142,15 @@ input[type=email]:focus{outline:2px solid var(--gold)}
   </div>
   <div class="foot">إعداد: عمر البشير — أكاديمية عمر © 2026<br>كل سؤال تحلّه اليوم، خطوة نحو نجاحك غدًا</div>
 </div>
+<div class="stickybar"><div class="in"><div class="t">هديتك المجانية بانتظارك</div><a href="#leadForm2">احصل عليها</a></div></div>
 
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-check-compat.js"></script>
 <script>
 // Firebase config + App Check site key are injected at deploy time (placeholders below).
-var firebaseConfig = {"apiKey":"AIzaSyA-7vZt3dCgxDuLprt8S4Ke5Ddv2UWsOgw","authDomain":"omar-school-academy.firebaseapp.com","projectId":"omar-school-academy","storageBucket":"omar-school-academy.firebasestorage.app","messagingSenderId":"1033456789012","appId":"1:1033456789012:web:8f9a0b1c2d3e4f5a6b7c8d"};
-var APPCHECK_KEY = "6Lf1sksuAAAAAPD84KZeeuocYm63sDPSPiK1s4H6";
+var firebaseConfig = /*__FIREBASE_CONFIG__*/{};
+var APPCHECK_KEY = "/*__APPCHECK_KEY__*/";
 var db = null;
 try {
   firebase.initializeApp(firebaseConfig);
@@ -218,7 +225,7 @@ function wireForm(formId, emailId, hpId, msgId){
       quizScore: quizScore
     }).then(function(){
       msg.className = 'msg ok';
-      msg.textContent = 'تم! سيصلك ملف «ابدأ التأسيس» على بريدك خلال اليوم نفسه. تفقّد بريدك، وإن لم تجده راجع مجلد الرسائل غير المرغوبة.';
+      msg.innerHTML = 'تم! حمّل هديتك الآن، وستصلك نسخة أيضًا على بريدك في الإرسال المسائي.<br><a class="cta" href="free-note.pdf" download style="margin-top:10px">تحميل «ابدأ التأسيس» الآن</a>';
       form.reset(); btn.disabled = false; btn.textContent = 'أرسل لي الملف المجاني';
     }).catch(function(){
       msg.className = 'msg err';
