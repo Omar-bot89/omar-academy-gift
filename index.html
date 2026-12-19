@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أكاديمية عمر — هديتك: ابدأ التأسيس</title>
+<meta name="description" content="نوطة تأسيس مجانية لطلاب شهادتي التاسع والبكالوريا: اختبار مستوى، درس كامل، وقوالب موضوع جاهزة. منصة أكاديمية عمر التفاعلية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#101623;--card:#182234;--bd:#34445f;--gold:#c9a227;--gold2:#e7c65a;--ar:#f3ead2;--en:#e8edf5;--mut:#aeb8c8;--ok:#7fc97f;--bad:#e08a8a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ar);font-family:Cairo,sans-serif;line-height:1.9}
+.wrap{max-width:640px;margin:0 auto;padding:28px 20px 40px}
+.kicker{color:var(--gold2);font-weight:700;font-size:15px;text-align:center}
+h1{font-size:32px;font-weight:800;text-align:center;margin:12px 0 10px;line-height:1.4}
+h2{font-size:23px;font-weight:800;margin:34px 0 14px}
+.sub{color:var(--mut);font-size:16px;text-align:center;line-height:2}
+.en{font-family:Lora,serif;direction:ltr;text-align:left;color:var(--en)}
+.stat{display:flex;gap:10px;margin:20px 0}
+.stat .s{flex:1;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 6px;text-align:center}
+.stat .n{font-size:25px;font-weight:800;color:var(--gold2)}
+.stat .l{font-size:13px;color:var(--mut);margin-top:2px}
+form{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:18px;margin-top:16px}
+input[type=email]{width:100%;background:var(--bg);border:1px solid var(--bd);border-radius:12px;color:var(--ar);padding:14px;font-size:16px;font-family:Cairo;text-align:right}
+input[type=email]:focus{outline:2px solid var(--gold)}
+.hp{position:absolute;left:-9999px;opacity:0}
+.cta{display:block;width:100%;background:var(--gold);color:#101623;font-weight:800;font-size:17px;border:0;border-radius:12px;padding:15px;margin-top:12px;cursor:pointer;font-family:Cairo;text-align:center;text-decoration:none}
+.cta:active{transform:scale(.99)}
+.note{color:var(--mut);font-size:13.5px;text-align:center;margin-top:10px}
+.verse{text-align:center;color:var(--gold2);font-size:17px;margin-top:20px}
+.who{display:flex;gap:10px;margin-bottom:12px}
+.who .w{flex:1;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 12px;font-size:14.5px;color:#dfe6f2}
+.who .w b{color:var(--gold2)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px 18px;margin-bottom:12px}
+.card .t{font-weight:800;font-size:17px;color:var(--gold2);margin-bottom:5px}
+.card .d{color:#dfe6f2;font-size:15px}
+.check{font-size:15.5px;line-height:2.2}
+.check span{color:var(--gold2);font-weight:800}
+.quiz{background:#0b101c;border:2px solid var(--bd);border-radius:18px;padding:18px;margin-top:8px}
+.quiz .qt{font-weight:800;color:var(--gold2);font-size:16px;margin-bottom:6px}
+.quiz .prog{color:var(--mut);font-size:13px}
+.quiz .q{font-size:16px;margin-top:8px}
+.quiz .o{display:block;width:100%;text-align:right;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:11px 13px;margin-top:8px;font-size:15px;color:var(--en);cursor:pointer;font-family:Lora,serif;direction:ltr}
+.quiz .o.right{border-color:var(--ok);color:var(--ok)}
+.quiz .o.wrong{border-color:var(--bad);color:var(--bad)}
+.quiz .fb{margin-top:12px;font-size:15px;display:none}
+.quiz .fb.good{color:var(--ok)}
+.quiz .fb.bad{color:var(--bad)}
+.quiz .next{display:none;margin-top:12px;background:var(--gold);color:#101623;font-weight:800;border:0;border-radius:10px;padding:11px 18px;font-family:Cairo;cursor:pointer;font-size:15px}
+.steps{display:flex;gap:10px;margin:18px 0}
+.step{flex:1;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 10px;text-align:center;font-size:14px;color:#dfe6f2}
+.step .n{width:30px;height:30px;border-radius:50%;background:var(--gold);color:#101623;font-weight:800;font-size:15px;margin:0 auto 8px;line-height:30px}
+.faq{border-bottom:1px solid var(--bd);padding:13px 2px;font-size:15.5px}
+.faq b{color:var(--gold2)}
+.social{display:flex;gap:10px;margin-top:16px}
+.social a{flex:1;text-align:center;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 6px;color:var(--ar);text-decoration:none;font-size:14.5px;font-weight:700}
+.foot{color:var(--mut);font-size:13px;text-align:center;margin-top:26px;line-height:2}
+.msg{display:none;margin-top:12px;border-radius:12px;padding:13px 15px;font-size:15px}
+.msg.ok{display:block;background:#1c2b1c;border:1px solid var(--ok);color:#cdeccd}
+.msg.err{display:block;background:#2b1c1c;border:1px solid var(--bad);color:#f0cdcd}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">أكاديمية عمر 🎓 لشهادتي التاسع والبكالوريا</div>
+  <h1>الإنجليزية ليست صعبة…<br>أنت فقط تحتاج بداية صحيحة</h1>
+  <div class="sub">منصة تفاعلية تبني أساسك خطوة بخطوة، بأسئلة بنمط الامتحان وتصحيح فوري، حتى تدخل قاعة الامتحان واثقًا. ابدأ بهديتك المجانية، ثم أكمل داخل المنصة.</div>
+  <div class="stat">
+    <div class="s"><div class="n">39</div><div class="l">درسًا تأسيسيًا</div></div>
+    <div class="s"><div class="n">158</div><div class="l">سؤالًا تفاعليًا</div></div>
+    <div class="s"><div class="n">100%</div><div class="l">تصحيح فوري</div></div>
+  </div>
+  <form id="leadForm1">
+    <input type="email" id="email1" placeholder="بريدك الإلكتروني" required autocomplete="email">
+    <input type="text" class="hp" id="hp1" tabindex="-1" autocomplete="off">
+    <button class="cta" type="submit">ابدأ بهديتك المجانية</button>
+    <div class="msg" id="msg1"></div>
+    <div class="note">ملف «ابدأ التأسيس» يصلك على بريدك — اختبار مستوى ودرس كامل وقوالب موضوع</div>
+  </form>
+  <div class="verse">﴿وَقُل رَّبِّ زِدْنِي عِلْمًا﴾</div>
+
+  <h2>لمن صُممت هذه المنصة؟</h2>
+  <div class="who">
+    <div class="w"><b>طالب التاسع</b><br>تستعد لشهادتك الأولى وتريد أساسًا متينًا من الآن</div>
+    <div class="w"><b>طالب البكالوريا</b><br>هدفك علامة عالية، والأساسيات هي مفتاحها</div>
+  </div>
+  <div class="who">
+    <div class="w"><b>من يشعر بالضعف</b><br>القواعد تتراكم عليك؟ نبدأ معك من الصفر بلا إحراج</div>
+    <div class="w"><b>من يخاف الموضوع</b><br>ستكتب موضوعك بقوالب جاهزة وخطوات واضحة</div>
+  </div>
+  <div class="card"><div class="t">لا تحتاج أن تكون ممتازًا لتبدأ</div><div class="d">تحتاج فقط أن تبدأ لتصبح ممتازًا. كل درس في المنصة يبني على الذي قبله، بلا قفزات وبلا تعقيد.</div></div>
+
+  <h2>ماذا ستجد داخل المنصة؟</h2>
+  <div class="card"><div class="t">📚 النوطة الشاملة + مقرر المادة كاملًا</div><div class="d">نوطة التأسيس الشاملة (39 درسًا و158 سؤالًا تفاعليًا) ومقرر اللغة الإنجليزية لشهادتي التاسع والبكالوريا كاملًا، درسًا درسًا بنمط الامتحان.</div></div>
+  <div class="card"><div class="t">🎯 اختبار مستوى وتحديات أسبوعية</div><div class="d">اختبار تحديد مستوى يوجّهك من أين تبدأ، وتحديات أسبوعية تبقيك في تقدم مستمر، بتصحيح فوري وشرح بالعربية.</div></div>
+  <div class="card"><div class="t">💾 تقدمك محفوظ + المزيد قادم</div><div class="d">تُحفظ إجاباتك وتكمل من حيث توقفت، مع نوطات متخصصة وبطاقات حفظ قادمة تباعًا داخل المنصة.</div></div>
+  <div class="card"><div class="t">🔒 محتوى المنصة للمشتركين المدعوين</div><div class="d">النوطة المجانية هديتك للبداية، أما محتوى المنصة الكامل فهو اشتراك خاص بالطلاب المدعوين والمسجلين، بمحتوى محمي ومتابعة من الأستاذ عمر البشير.</div></div>
+  <div class="check">
+    <div><span>✓</span> افهم القاعدة بمثال وفخّ امتحان</div>
+    <div><span>✓</span> تدرّب فورًا وصحّح خطأك في لحظته</div>
+    <div><span>✓</span> راجع تقدمك واعرف مستواك الحقيقي</div>
+  </div>
+
+  <h2>جرّب أسلوبنا الآن</h2>
+  <div class="quiz" id="quizBox">
+    <div class="qt">اختبار مستوى مصغر <span class="prog" id="qProg"></span></div>
+    <div class="q en" id="qText"></div>
+    <div class="q" id="qAr"></div>
+    <div id="qOpts"></div>
+    <div class="fb" id="qFb"></div>
+    <button class="next" id="qNext">السؤال التالي</button>
+  </div>
+  <div class="steps">
+    <div class="step"><div class="n">1</div>أدخل بريدك</div>
+    <div class="step"><div class="n">2</div>يصلك الملف المجاني</div>
+    <div class="step"><div class="n">3</div>اطلب دعوة المنصة</div>
+  </div>
+  <form id="leadForm2">
+    <input type="email" id="email2" placeholder="بريدك الإلكتروني" required autocomplete="email">
+    <input type="text" class="hp" id="hp2" tabindex="-1" autocomplete="off">
+    <button class="cta" type="submit">أرسل لي الملف المجاني</button>
+    <div class="msg" id="msg2"></div>
+  </form>
+
+  <h2>أسئلة تسألها الآن</h2>
+  <div class="faq"><b>ما المجاني هنا بالضبط؟</b><br>النوطة المجانية «ابدأ التأسيس» هدية كاملة بلا مقابل. أما محتوى المنصة الشامل فهو اشتراك للطلاب المدعوين والمسجلين.</div>
+  <div class="faq"><b>كيف أدخل المنصة؟</b><br>اطلب دعوتك عبر حساباتنا، وسنرسل لك تفاصيل الاشتراك والدعوة على بريدك.</div>
+  <div class="faq"><b>هل يعمل على الهاتف؟</b><br>نعم، المنصة مصممة للهاتف أولًا، وتقدمك محفوظ تلقائيًا.</div>
+  <div class="faq"><b>مستواي ضعيف جدًا، هل يناسبني؟</b><br>صُمم لك تحديدًا: نبدأ من بناء الجملة الأولى.</div>
+
+  <div class="social">
+    <a href="https://www.instagram.com/omar.academy.sy/" target="_blank" rel="noopener">إنستغرام</a>
+    <a href="https://www.facebook.com/Omar.academy.sy" target="_blank" rel="noopener">فيسبوك</a>
+    <a href="https://t.me/omar_academy_sy" target="_blank" rel="noopener">تيليغرام</a>
+  </div>
+  <div class="foot">إعداد: عمر البشير — أكاديمية عمر © 2026<br>كل سؤال تحلّه اليوم، خطوة نحو نجاحك غدًا</div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-check-compat.js"></script>
+<script>
+// Firebase config + App Check site key are injected at deploy time (placeholders below).
+var firebaseConfig = /*__FIREBASE_CONFIG__*/{};
+var APPCHECK_KEY = "/*__APPCHECK_KEY__*/";
+var db = null;
+try {
+  firebase.initializeApp(firebaseConfig);
+  if (APPCHECK_KEY && APPCHECK_KEY.indexOf("__") === -1) {
+    firebase.appCheck().activate(new firebase.appCheck.ReCaptchaEnterpriseProvider(APPCHECK_KEY), true);
+  }
+  db = firebase.firestore();
+} catch (e) { db = null; }
+
+var quizScore = -1;
+var QS = [
+  {q:"Look! The baby ___ now.", ar:"انظر! الطفل ___ الآن.", o:["sleeps","is sleeping","sleeping"], a:1,
+   fb:"كلمتا Look وnow تعنيان حدثًا يقع الآن، فنستخدم المضارع المستمر: is + verb-ing."},
+  {q:"Water ___ at 100 degrees Celsius.", ar:"الماء ___ عند درجة حرارة 100 مئوية.", o:["boil","is boiling","boils"], a:2,
+   fb:"الحقائق الثابتة تأخذ المضارع البسيط، والفاعل water مفرد فيأخذ الفعل s."},
+  {q:"She ___ to her lessons every day.", ar:"هي ___ إلى دروسها كل يوم.", o:["go","goes","going"], a:1,
+   fb:"every day تعني عادة متكررة، فالمضارع البسيط، ومع she نضيف es إلى الفعل."}
+];
+var qi = 0, qScore = 0, qAnswered = false;
+var qText = document.getElementById('qText'), qAr = document.getElementById('qAr'),
+    qOpts = document.getElementById('qOpts'), qFb = document.getElementById('qFb'),
+    qNext = document.getElementById('qNext'), qProg = document.getElementById('qProg');
+function showQ(){
+  qAnswered = false;
+  var Q = QS[qi];
+  qProg.textContent = "— سؤال " + (qi+1) + " من " + QS.length;
+  qText.textContent = Q.q; qAr.textContent = Q.ar;
+  qOpts.innerHTML = ""; qFb.style.display = "none"; qNext.style.display = "none";
+  Q.o.forEach(function(opt, i){
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'o';
+    b.textContent = "ABC"[i] + ") " + opt;
+    b.onclick = function(){
+      if (qAnswered) return; qAnswered = true;
+      var btns = qOpts.children;
+      btns[Q.a].classList.add('right');
+      if (i === Q.a) { qScore++; qFb.className = 'fb good'; qFb.textContent = "أحسنت! " + Q.fb; }
+      else { btns[i].classList.add('wrong'); qFb.className = 'fb bad'; qFb.textContent = "ليست الإجابة الصحيحة. " + Q.fb; }
+      qFb.style.display = 'block';
+      qNext.textContent = (qi === QS.length - 1) ? "اعرض نتيجتي" : "السؤال التالي";
+      qNext.style.display = 'inline-block';
+    };
+    qOpts.appendChild(b);
+  });
+}
+qNext.onclick = function(){
+  if (qi < QS.length - 1) { qi++; showQ(); return; }
+  quizScore = qScore;
+  qProg.textContent = "";
+  qText.textContent = ""; qAr.textContent = "";
+  var verdict = qScore === 3 ? "ممتاز! أساسك قوي، والمنصة ستصقل مهارتك لعلامة أعلى."
+    : qScore === 2 ? "جيد! عندك أساس يحتاج ترميمًا بسيطًا — هذا ما تفعله المنصة."
+    : "بداية موفقة! هذه الأسئلة بالضبط ما ستبنيه خطوة بخطوة في المنصة.";
+  qOpts.innerHTML = "<div class='q'>نتيجتك: " + qScore + " من " + QS.length + "<br>" + verdict + "<br>الاختبار الكامل (10 أسئلة) داخل ملفك المجاني.</div>";
+  qFb.style.display = 'none'; qNext.style.display = 'none';
+};
+showQ();
+
+function validEmail(e){ return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e); }
+function wireForm(formId, emailId, hpId, msgId){
+  var form = document.getElementById(formId), msg = document.getElementById(msgId);
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var email = document.getElementById(emailId).value.trim().toLowerCase();
+    if (document.getElementById(hpId).value) return; // honeypot
+    if (!validEmail(email)) { msg.className = 'msg err'; msg.textContent = 'تأكد من كتابة بريدك الإلكتروني بشكل صحيح.'; return; }
+    if (!db) { msg.className = 'msg err'; msg.textContent = 'حدث خلل مؤقت، حاول بعد قليل أو راسلنا على حساباتنا.'; return; }
+    var btn = form.querySelector('button'); btn.disabled = true; btn.textContent = 'جارٍ الإرسال…';
+    db.collection('leads').add({
+      email: email,
+      created: firebase.firestore.FieldValue.serverTimestamp(),
+      source: 'landing',
+      quizScore: quizScore
+    }).then(function(){
+      msg.className = 'msg ok';
+      msg.textContent = 'تم! سيصلك ملف «ابدأ التأسيس» على بريدك خلال اليوم نفسه. تفقّد بريدك، وإن لم تجده راجع مجلد الرسائل غير المرغوبة.';
+      form.reset(); btn.disabled = false; btn.textContent = 'أرسل لي الملف المجاني';
+    }).catch(function(){
+      msg.className = 'msg err';
+      msg.textContent = 'حدث خلل مؤقت، حاول بعد قليل أو راسلنا على حساباتنا.';
+      btn.disabled = false; btn.textContent = 'أرسل لي الملف المجاني';
+    });
+  });
+}
+wireForm('leadForm1','email1','hp1','msg1');
+wireForm('leadForm2','email2','hp2','msg2');
+</script>
+</body>
+</html>
