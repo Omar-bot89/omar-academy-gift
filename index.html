@@ -225,7 +225,7 @@ function wireForm(formId, emailId, hpId, msgId){
       quizScore: quizScore
     }).then(function(){
       msg.className = 'msg ok';
-      msg.innerHTML = 'تم! حمّل هديتك الآن، وستصلك نسخة أيضًا على بريدك في الإرسال المسائي.<br><a class="cta" href="free-note.pdf" download style="margin-top:10px">تحميل «ابدأ التأسيس» الآن</a>';
+      msg.innerHTML = 'تم! حمّل هديتك الآن، وستصلك نسخة أيضًا على بريدك خلال ساعات.<br><a class="cta" href="free-note.pdf" download style="margin-top:10px">تحميل «ابدأ التأسيس» الآن</a>';
       form.reset(); btn.disabled = false; btn.textContent = 'أرسل لي الملف المجاني';
     }).catch(function(){
       msg.className = 'msg err';
